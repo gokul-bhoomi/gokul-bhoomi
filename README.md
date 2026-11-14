@@ -1,6 +1,6 @@
 ### Hi, I'm Gokul 👋
 
-🌐 **[gokul-bhoomi.github.io](https://gokul-bhoomi.github.io)**: my resume
+🌐 **[gokul-bhoomi.github.io](https://gokul-bhoomi.github.io)**
 
 #### 🎮 Games I've made
 
